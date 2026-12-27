@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:59:21.625Z",
+  "updated": "2026-12-27T05:43:00.599Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2713,7 +2713,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-26T22:23:07Z",
-        "commits7d": 21,
+        "commits7d": 20,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3636,7 +3636,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 229,
-        "pushedAt": "2026-12-27T01:39:35Z"
+        "pushedAt": "2026-12-27T05:04:18Z"
       }
     },
     {
@@ -3707,7 +3707,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1381,
+        "stars": 1382,
         "pushedAt": "2026-12-26T23:57:41Z"
       }
     },
@@ -14358,13 +14358,6 @@
       "pushedAt": "2026-12-25T19:16:54Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-27",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "M374LX/alexvsbus",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14384,14 +14377,30 @@
       "auto": true,
       "seenAt": "2026-12-27",
       "pushedAt": "2026-12-26T23:17:34.608Z"
+    },
+    {
+      "repo": "astronordic/vikings-larp-win64",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T05:12:48Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-25T23:44:56Z"
+    },
+    {
+      "repo": "gitlab.com/ChrissNeo/gta-6-windows-phone-notifications",
+      "reason": "thin (substance 23)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T05:12:05.477Z"
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-27",
-      "kind": "new",
-      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
-    },
     {
       "date": "2026-12-27",
       "kind": "new",
@@ -14410,7 +14419,7 @@
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 97)."
+      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 96)."
     },
     {
       "date": "2026-12-27",
@@ -14426,6 +14435,11 @@
       "date": "2026-12-27",
       "kind": "new",
       "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 35)."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "new",
+      "text": "Scout spotted Dgiego38/gta6-ios-port (possible effort, substance 47)."
     },
     {
       "date": "2026-12-27",
@@ -14615,17 +14629,17 @@
     {
       "date": "2026-12-27",
       "kind": "new",
+      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "new",
       "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
     },
     {
       "date": "2026-12-27",
       "kind": "new",
       "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 59)."
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "new",
-      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
       "date": "2026-12-27",
@@ -14645,7 +14659,7 @@
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted kyzarlua/vaelor (possible effort, substance 81)."
+      "text": "Scout spotted kyzarlua/vaelor (possible effort, substance 78)."
     },
     {
       "date": "2026-12-27",
@@ -15125,9 +15139,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-27T01:59:21.625Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 171 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-27T01:59:21.625Z",
+    "lastRun": "2026-12-27T05:43:00.599Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 172 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-27T05:43:00.599Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
